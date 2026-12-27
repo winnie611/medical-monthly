@@ -1,0 +1,457 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T09:45:20.765Z",
+  "title": "Design System: 医学资讯月报 · 临床处方集",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "诊室纸张",
+        "canonical": "#F1F3EC",
+        "tonalRamp": [
+          "#0d0e0a",
+          "#262722",
+          "#42433e",
+          "#60615b",
+          "#7f817b",
+          "#a0a29c",
+          "#c3c5be",
+          "#e7e9e1"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "纸背",
+        "canonical": "#E4E9DF",
+        "tonalRamp": [
+          "#0c0e09",
+          "#242821",
+          "#40443c",
+          "#5e625a",
+          "#7d8279",
+          "#9fa39a",
+          "#c1c6bc",
+          "#e5eae1"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "处方笺白",
+        "canonical": "#FAFBF7",
+        "tonalRamp": [
+          "#0d0e0b",
+          "#262724",
+          "#424340",
+          "#60615d",
+          "#80817d",
+          "#a1a29e",
+          "#c4c5c0",
+          "#e7e8e4"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "墨绿黑",
+        "canonical": "#142019",
+        "tonalRamp": [
+          "#05100a",
+          "#1f2923",
+          "#3b453f",
+          "#5a635d",
+          "#7a837d",
+          "#9ca49f",
+          "#c0c6c2",
+          "#e5e9e6"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "次墨",
+        "canonical": "#3F4F47",
+        "tonalRamp": [
+          "#04100a",
+          "#1b2a23",
+          "#36473e",
+          "#57645d",
+          "#78837d",
+          "#9aa49f",
+          "#bec6c2",
+          "#e4e9e6"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "淡墨",
+        "canonical": "#56665E",
+        "tonalRamp": [
+          "#05100b",
+          "#1c2a23",
+          "#37473f",
+          "#54655c",
+          "#77847d",
+          "#9aa49f",
+          "#bec6c2",
+          "#e4e9e6"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "细线",
+        "canonical": "#C6D0C6",
+        "tonalRamp": [
+          "#090f09",
+          "#222922",
+          "#3d453d",
+          "#5a635b",
+          "#7a837a",
+          "#9ba59b",
+          "#bdc8bd",
+          "#e4eae4"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "强线",
+        "canonical": "#9EADA3",
+        "tonalRamp": [
+          "#06100a",
+          "#1e2a22",
+          "#39463e",
+          "#57645b",
+          "#75857b",
+          "#96a69b",
+          "#bdc7c0",
+          "#e3eae5"
+        ]
+      },
+      "line-control": {
+        "role": "neutral",
+        "displayName": "控件描边",
+        "canonical": "#7C8C83",
+        "tonalRamp": [
+          "#05100a",
+          "#1d2a23",
+          "#38463e",
+          "#55655c",
+          "#74857b",
+          "#99a59e",
+          "#bdc7c1",
+          "#e3eae6"
+        ]
+      },
+      "forest": {
+        "role": "primary",
+        "displayName": "深墨绿",
+        "canonical": "#0E2A21",
+        "tonalRamp": [
+          "#00120b",
+          "#142c24",
+          "#324840",
+          "#52665e",
+          "#74857e",
+          "#97a59f",
+          "#bbc7c2",
+          "#e1eae7"
+        ]
+      },
+      "forest-2": {
+        "role": "primary",
+        "displayName": "墨绿浅阶",
+        "canonical": "#173A2F",
+        "tonalRamp": [
+          "#00130a",
+          "#062e23",
+          "#2d493f",
+          "#4e675e",
+          "#70867e",
+          "#94a69f",
+          "#b9c8c2",
+          "#e0ebe6"
+        ]
+      },
+      "cream": {
+        "role": "primary",
+        "displayName": "奶油纸",
+        "canonical": "#F4EEDF",
+        "tonalRamp": [
+          "#100d05",
+          "#2a261c",
+          "#474236",
+          "#656053",
+          "#858072",
+          "#a7a193",
+          "#cac4b4",
+          "#eee7d7"
+        ]
+      },
+      "cream-dim": {
+        "role": "primary",
+        "displayName": "奶油灰",
+        "canonical": "#C3D0C6",
+        "tonalRamp": [
+          "#080f0a",
+          "#202922",
+          "#3b453e",
+          "#58645b",
+          "#78847a",
+          "#98a59b",
+          "#bac8be",
+          "#e3eae5"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "朱红核对色",
+        "canonical": "#D2471E",
+        "tonalRamp": [
+          "#3b0000",
+          "#620000",
+          "#8a0000",
+          "#b31900",
+          "#cd5534",
+          "#e58368",
+          "#fbae99",
+          "#ffdacc"
+        ]
+      },
+      "accent-strong": {
+        "role": "primary",
+        "displayName": "朱红文字色",
+        "canonical": "#B23A17",
+        "tonalRamp": [
+          "#370000",
+          "#5d0000",
+          "#850000",
+          "#ad2800",
+          "#c06148",
+          "#d98a75",
+          "#f1b3a2",
+          "#ffdcd0"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "浅朱红",
+        "canonical": "#F29B76",
+        "tonalRamp": [
+          "#2c0000",
+          "#4e0700",
+          "#712800",
+          "#954621",
+          "#bb6640",
+          "#e2865e",
+          "#f5b296",
+          "#ffdece"
+        ]
+      },
+      "verify": {
+        "role": "primary",
+        "displayName": "处方绿",
+        "canonical": "#0F6B57",
+        "tonalRamp": [
+          "#00160a",
+          "#003322",
+          "#00513e",
+          "#296e5c",
+          "#568d7d",
+          "#81ac9e",
+          "#abcdc2",
+          "#d7eee6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "刊头 Display",
+        "purpose": "仅用于封面“医学资讯 / 月报”两行刊头。"
+      },
+      "headline": {
+        "displayName": "科室标题",
+        "purpose": "科室区块的宋体标题。"
+      },
+      "section-title": {
+        "displayName": "章节标题",
+        "purpose": "本期目录与核查说明的宋体标题。"
+      },
+      "entry-title": {
+        "displayName": "条目标题",
+        "purpose": "资讯标题按钮文字。"
+      },
+      "body": {
+        "displayName": "正文",
+        "purpose": "原文重点、核查说明与字段值。"
+      },
+      "label": {
+        "displayName": "字段标签",
+        "purpose": "原文重点标签与小型字段名。"
+      },
+      "meta": {
+        "displayName": "元信息",
+        "purpose": "日期、条数、期号、URL 与核对章月份。"
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-ledger",
+        "value": "cubic-bezier(.2,.8,.2,1)",
+        "purpose": "条目展开、加号旋转、搜索框聚焦底线的默认缓动。"
+      },
+      {
+        "name": "fold-duration",
+        "value": "340ms",
+        "purpose": "条目正文 grid-template-rows 0fr → 1fr 的展开时长。"
+      },
+      {
+        "name": "state-duration",
+        "value": "160ms",
+        "purpose": "按钮、胶囊、目录行的颜色与边框过渡。"
+      },
+      {
+        "name": "toast-duration",
+        "value": "2200ms",
+        "purpose": "提示条自动隐藏前的停留时间。"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "max-width: 359px",
+        "purpose": "收窄页面内边距（16px）、字段表改为单列、按钮减小水平内边距。"
+      },
+      {
+        "name": "wide",
+        "value": "min-width: 640px",
+        "purpose": "放大刊头说明、章节与条目标题、要点与字段字号。"
+      },
+      {
+        "name": "reading-wrap",
+        "value": "760px",
+        "purpose": "全站单列最大宽度（内容区 720px），桌面端不变。"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "展开条目内的“打开原文”主按钮：深墨绿底、奶油字、44px 高。",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\" onclick=\"return false\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M14 5h5v5\"/><path d=\"M19 5l-8 8\"/><path d=\"M10 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4\"/></svg><span>打开原文</span></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:6px;font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:14px;font-weight:500;line-height:1;letter-spacing:.01em;white-space:nowrap;text-decoration:none;box-sizing:border-box;transition:background .16s,border-color .16s,color .16s}.ds-btn:focus-visible{outline:2px solid #B23A17;outline-offset:3px}.ds-btn-primary{background:#0E2A21;border:1px solid #0E2A21;color:#F4EEDF}.ds-btn-primary:hover{background:#173A2F;border-color:#173A2F}.ds-btn-primary:active{background:#0A1F18}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "“复制链接”次级按钮：透明底、控件描边、悬停纸背色。",
+      "html": "<button class=\"ds-btn ds-btn-ghost\" type=\"button\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"9\" y=\"9\" width=\"11\" height=\"11\" rx=\"1.5\"/><path d=\"M5 15V6a2 2 0 0 1 2-2h9\"/></svg><span>复制链接</span></button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:6px;font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:14px;font-weight:500;line-height:1;letter-spacing:.01em;white-space:nowrap;text-decoration:none;cursor:pointer;box-sizing:border-box;transition:background .16s,border-color .16s,color .16s}.ds-btn:focus-visible{outline:2px solid #B23A17;outline-offset:3px}.ds-btn-ghost{background:transparent;border:1px solid #7C8C83;color:#142019}.ds-btn-ghost:hover{background:#E4E9DF;border-color:#56665E}.ds-btn-ghost:active{background:#C6D0C6}"
+    },
+    {
+      "name": "Share Button",
+      "kind": "button",
+      "description": "封面与页脚深底上的“分享本期”描边按钮。",
+      "html": "<button class=\"ds-share\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 15V4\"/><path d=\"M8 8l4-4 4 4\"/><path d=\"M5 13v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5\"/></svg><span>分享本期</span></button>",
+      "css": ".ds-share{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid rgba(244,238,223,.42);border-radius:6px;background:transparent;color:#F4EEDF;font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:14px;font-weight:500;letter-spacing:.02em;cursor:pointer;box-sizing:border-box;transition:background .18s,border-color .18s}.ds-share:hover{background:#173A2F;border-color:#C3D0C6}.ds-share:active{background:#0A2019}.ds-share:focus-visible{outline:2px solid #F29B76;outline-offset:3px}"
+    },
+    {
+      "name": "Type Tag",
+      "kind": "chip",
+      "refersTo": "type-tag",
+      "description": "资讯类型只读标签：指南/共识为朱红文字，政策为处方绿，其余为中性描边。",
+      "html": "<div style=\"display:flex;gap:10px;flex-wrap:wrap\"><span class=\"ds-tag\">研究</span><span class=\"ds-tag ds-tag-accent\">指南</span><span class=\"ds-tag ds-tag-verify\">政策</span></div>",
+      "css": ".ds-tag{display:inline-flex;align-items:center;height:22px;padding:0 9px;border:1px solid #9EADA3;border-radius:999px;font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:11.5px;font-weight:500;line-height:1;letter-spacing:.08em;color:#3F4F47;white-space:nowrap;box-sizing:border-box}.ds-tag-accent{color:#B23A17;border-color:currentColor}.ds-tag-verify{color:#0F6B57;border-color:currentColor}"
+    },
+    {
+      "name": "Rail Chip",
+      "kind": "nav",
+      "refersTo": "rail-chip",
+      "description": "粘性科室导航轨中的胶囊：默认纸白底，当前科室墨绿底奶油字。",
+      "html": "<div style=\"display:flex;gap:6px;background:#F1F3EC;padding:5px;flex-wrap:wrap\"><button class=\"ds-chip\" type=\"button\">心血管<span class=\"ds-chip-count\">3</span></button><button class=\"ds-chip ds-chip-active\" type=\"button\" aria-current=\"true\">内分泌<span class=\"ds-chip-count\">3</span></button></div>",
+      "css": ".ds-chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid #7C8C83;border-radius:4px;background:#FAFBF7;color:#3F4F47;font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:13.5px;font-weight:500;line-height:1;letter-spacing:.01em;white-space:nowrap;cursor:pointer;box-sizing:border-box;transition:background .16s,color .16s,border-color .16s}.ds-chip:hover{background:#E4E9DF;border-color:#7C8C83;color:#142019}.ds-chip:focus-visible{outline:2px solid #B23A17;outline-offset:3px}.ds-chip-count{font-family:SFMono-Regular, Menlo, Consolas, monospace;font-size:11.5px;font-weight:500;color:#56665E}.ds-chip-active{background:#0E2A21;border-color:#0E2A21;color:#F4EEDF}.ds-chip-active .ds-chip-count{color:#C3D0C6}.ds-chip-active:hover{background:#173A2F;border-color:#173A2F;color:#F4EEDF}"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "压在封面下缘的搜索框：聚焦时底边出现 2px 朱红线。",
+      "html": "<div class=\"ds-search\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#56665E\" stroke-width=\"1.8\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"M16 16l4.5 4.5\"/></svg><input class=\"ds-search-input\" type=\"search\" placeholder=\"搜索科室、疾病、药物或机构\" aria-label=\"搜索\"></div>",
+      "css": ".ds-search{position:relative;display:flex;align-items:center;gap:8px;height:56px;padding:0 6px 0 14px;background:#FAFBF7;border:1px solid #7C8C83;border-radius:8px;box-sizing:border-box}.ds-search::after{content:\"\";position:absolute;left:-1px;right:-1px;bottom:-1px;height:2px;background:#D2471E;border-radius:0 0 8px 8px;transform:scaleX(0);transform-origin:0 50%;transition:transform .25s cubic-bezier(.2,.8,.2,1)}.ds-search:focus-within{border-color:#0E2A21}.ds-search:focus-within::after{transform:scaleX(1)}.ds-search-input{flex:1 1 auto;min-width:0;height:100%;padding:0 4px;border:0;background:transparent;font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:16px;color:#142019;outline:none}.ds-search-input::placeholder{color:#56665E;opacity:1}"
+    },
+    {
+      "name": "TOC Item",
+      "kind": "custom",
+      "refersTo": "toc-item",
+      "description": "两列目录中的一行：科室名 + 点线 + 等宽条数，46px 触控高度。",
+      "html": "<div style=\"width:300px;background:#F1F3EC\"><a class=\"ds-toc\" href=\"#\" onclick=\"return false\"><span class=\"ds-toc-name\">心血管内科</span><span class=\"ds-toc-dots\" aria-hidden=\"true\"></span><span class=\"ds-toc-count\">3</span></a></div>",
+      "css": ".ds-toc{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:6px;min-height:46px;padding:11px 0 10px;border-bottom:1px solid #C6D0C6;text-decoration:none;color:#142019;box-sizing:border-box;transition:color .15s}.ds-toc-name{font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:15px;font-weight:500;line-height:1.5;letter-spacing:.01em;white-space:nowrap}.ds-toc-dots{border-bottom:1px dotted #9EADA3;transform:translateY(-4px);min-width:12px;transition:border-color .15s}.ds-toc-count{font-family:SFMono-Regular, Menlo, Consolas, monospace;font-size:12.5px;color:#56665E;transition:color .15s}.ds-toc:hover .ds-toc-name,.ds-toc:hover .ds-toc-count{color:#B23A17}.ds-toc:hover .ds-toc-dots{border-bottom-color:#B23A17}.ds-toc:focus-visible{outline:2px solid #B23A17;outline-offset:3px}"
+    },
+    {
+      "name": "Ledger Entry (collapsed)",
+      "kind": "card",
+      "description": "资讯条目的折叠态：等宽日期 + 类型标签 + 标题 + 圆形加号 + 来源摘要，细线分隔，无卡片底。",
+      "html": "<article class=\"ds-entry\"><div class=\"ds-entry-meta\"><time>2026.12.04</time><span class=\"ds-tag ds-tag-accent\">指南</span></div><h3 class=\"ds-entry-title\"><button class=\"ds-entry-toggle\" type=\"button\" aria-expanded=\"false\"><span>中国成人社区获得性肺炎诊断和治疗指南（2026年版）</span><span class=\"ds-plus\" aria-hidden=\"true\"></span></button></h3><p class=\"ds-entry-short\">中华医学会呼吸病学分会 · 中华结核和呼吸杂志</p></article>",
+      "css": ".ds-entry{border-bottom:1px solid #C6D0C6;padding:18px 0 16px;background:transparent}.ds-entry-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.ds-entry-meta time{font-family:SFMono-Regular, Menlo, Consolas, monospace;font-size:12.5px;line-height:1.5;letter-spacing:.03em;color:#56665E}.ds-entry .ds-tag{display:inline-flex;align-items:center;height:22px;padding:0 9px;border:1px solid currentColor;border-radius:999px;font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:11.5px;font-weight:500;line-height:1;letter-spacing:.08em;white-space:nowrap;box-sizing:border-box}.ds-entry .ds-tag-accent{color:#B23A17}.ds-entry-title{margin:9px 0 0;font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:17.5px;font-weight:600;line-height:1.55;letter-spacing:.005em}.ds-entry-toggle{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;width:100%;min-height:44px;padding:0;border:0;background:none;text-align:left;color:#142019;cursor:pointer}.ds-entry-toggle:hover > span:first-child{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:#9EADA3}.ds-entry-toggle:focus-visible{outline:2px solid #B23A17;outline-offset:3px}.ds-plus{position:relative;flex:0 0 auto;width:22px;height:22px;margin-top:3px;border:1px solid #9EADA3;border-radius:50%;color:#3F4F47;box-sizing:border-box}.ds-plus::before,.ds-plus::after{content:\"\";position:absolute;top:50%;left:50%;background:currentColor;border-radius:1px}.ds-plus::before{width:10px;height:1.5px;transform:translate(-50%,-50%)}.ds-plus::after{width:1.5px;height:10px;transform:translate(-50%,-50%)}.ds-entry-short{margin:7px 0 0;font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:13px;line-height:1.55;color:#56665E}"
+    },
+    {
+      "name": "Seal",
+      "kind": "custom",
+      "description": "封面右侧的朱红“核对章”：宋体数字 + 条已核原文 + 等宽月份，旋转 -6°。",
+      "html": "<div style=\"background:#0E2A21;padding:24px;display:inline-block\"><div class=\"ds-seal\"><span class=\"ds-seal-num\">46</span><span class=\"ds-seal-txt\">条已核原文</span><span class=\"ds-seal-date\">2026.12</span></div></div>",
+      "css": ".ds-seal{position:relative;width:112px;height:112px;border:1.5px solid #D2471E;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;transform:rotate(-6deg);color:#F29B76;line-height:1;box-sizing:border-box;user-select:none}.ds-seal::before{content:\"\";position:absolute;inset:5px;border:1px dashed rgba(242,155,118,.62);border-radius:50%}.ds-seal-num{font-family:Songti SC, STSong, Noto Serif SC, SimSun, serif;font-weight:700;font-size:38px;line-height:.95}.ds-seal-txt{font-family:PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif;font-size:11px;font-weight:500;letter-spacing:.08em;margin-top:2px}.ds-seal-date{font-family:SFMono-Regular, Menlo, Consolas, monospace;font-size:9.5px;letter-spacing:.06em;margin-top:3px;color:rgba(242,155,118,.92)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "临床处方集",
+    "overview": "这本月报被设计成一本可以滑动的处方集，而不是一个资讯 App。首屏是一张深墨绿的封面：大号宋体刊头、等宽日期区间、一枚略向左倾斜的朱红“核对章”与一个压在封面暗色边缘上的搜索框；紧接着就是两列“本期目录”，16 个科室带点线与条数。目录本身就是首屏的主视觉，医生打开链接的第一眼就能看见“本期覆盖哪些科室、各有多少条”。\n\n目录之下是“核查说明”，然后是粘在顶部的科室导航轨，以及按科室分组的 46 条资讯条目。每条条目都像处方笺上的一行记录：等宽日期与来源、细线分隔、一个可展开的“原文重点”区（字段表 + 带朱红小方块的要点 + 原始链接）。没有卡片、没有圆角容器、没有投影、没有插画；层级完全靠字体、留白和 1px 细线建立。信息密度中等偏高，但每条要点保持 15px/1.8 的行高，适合手机短时精读。",
+    "keyCharacteristics": [
+      "冷灰绿纸张底 + 深墨绿封面与页脚，首尾呼应成一册书的开合。",
+      "宋体只承担刊头、章节标题与“核对章”数字；条目标题和正文用黑体，日期、DOI 与计数用等宽字体。",
+      "没有投影和卡片：条目之间只有 1px 细线，状态靠颜色、下划线与朱红小方块表达。",
+      "所有交互控件触控高度 ≥44px；正文与浅底文字对比度 ≥4.5:1。"
+    ],
+    "rules": [
+      {
+        "name": "The Verification Ink Rule",
+        "body": "朱红只用于“核对与定位”：印章、方块标记、进度条、聚焦底线。大面积朱红底色被禁止；浅底上的朱红文字一律使用 accent-strong，accent 只做图形或 ≥24px 的大字。",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink-on-Dark Rule",
+        "body": "深墨绿底上的次级文字使用 cream-dim，严禁直接把 ink-3 放到深底上；浅底上的正文禁止使用 accent 原文色。",
+        "section": "colors"
+      },
+      {
+        "name": "The Display-Only Serif Rule",
+        "body": "宋体只出现在刊头、章节标题、核对章数字与页脚“本期完”；条目标题、按钮、标签一律黑体，避免小字号宋体在 Windows/Android 上发虚。",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Meta Rule",
+        "body": "所有日期、期号、条数与 URL 使用等宽字体；日期展示为 YYYY.MM.DD，同时在 <time datetime> 中保留 ISO 原值。",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Ledger Rule",
+        "body": "禁止卡片、阴影、渐变与模糊；需要区分模块时，用 1px/1.5px 细线、上下留白或整块深墨绿底色，而不是浮起的面板。",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do 用 1px rule / 1.5px ink 细线和留白划分模块，保持“纸面账本”的平面感。",
+      "Do 保持每个可点击控件（目录行、胶囊、按钮、搜索清除、回到顶部）≥44px 的触控高度。",
+      "Do 深底文字使用 cream / cream-dim，浅底正文使用 ink / ink-2 / ink-3；朱红文字在浅底上只用 accent-strong。",
+      "Do 让日期、来源、原文链接在折叠与展开两种状态下都能被看到或一步到达；URL 原文以等宽字体完整显示，复制链接在失败时回退到 execCommand 并给出提示。",
+      "Do 用 aria-expanded、aria-controls、aria-current、aria-live、inert 与 <time datetime> 表达状态；在 prefers-reduced-motion: reduce 下关闭过渡并改用即时滚动。",
+      "Do 通过 src/data.js 更新条目的标题、要点、日期与链接，再运行 node src/build.mjs 重新生成单文件 index.html。"
+    ],
+    "donts": [
+      "Don't 给条目、目录或搜索框加投影、渐变、毛玻璃或大圆角卡片；不要嵌套卡片。",
+      "Don't 用 >1px 的彩色左边框/右边框做强调，也不要用 emoji 代替图标；图标一律内联 SVG。",
+      "Don't 在刊头上方添加小标签式眉标（kicker），或给标题使用渐变文字。",
+      "Don't 把宋体用于 17px 以下的正文或按钮文字。",
+      "Don't 在数据中编造来源、日期、链接或研究结论；每条要点保持 100–200 字并保留原文的适用人群与限定条件。"
+    ]
+  }
+}
